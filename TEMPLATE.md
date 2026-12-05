@@ -1,6 +1,6 @@
-# Gitea 28 Git Forge: composer spec
+# Gitea Git Forge: composer spec
 
-Listing name: **Gitea 28 Git Forge**
+Listing name: **Gitea Git Forge**
 Description (68 chars): Self-hosted Git service: repos, pull requests, issues, packages, SSH
 Category: Other. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitea.svg`
 Repository: `baranberkay96/gitea-railway` (this folder is the repo root).

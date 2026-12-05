@@ -1,5 +1,5 @@
 {
-  "name": "Gitea 28 Git Forge",
+  "name": "Gitea Git Forge",
   "description": "Self-hosted Git service: repos, pull requests, issues, packages, SSH",
   "category": "Other",
   "tags": [
@@ -275,5 +275,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "Gitea 28 Git Forge"
 }
